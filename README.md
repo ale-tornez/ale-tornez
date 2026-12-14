@@ -23,7 +23,7 @@ Todo lo que ves aquí lo construí yo, de la idea al lanzamiento 🇲🇽
 
 | | Proyecto | Qué resuelve |
 |:-:|---|---|
-| 👩‍💻 | **STEAM HER** | Comunidad para que más mujeres encuentren su lugar en ciencia y tecnología |
+| 👩‍💻 | **STEAM HER** | Comunidad de 97 integrantes para que más mujeres encuentren su lugar en ciencia y tecnología |
 | 📰 | **Medio digital autónomo** | Un sistema que detecta noticias, verifica la fuente, arma la pieza y la publica solo, todos los días |
 | 🔐 | **Agente de noticias de ciberseguridad** | Reúne las alertas del día y las entrega por Telegram en palabras sencillas |
 | 🌸 | **Compañera de nutrición por WhatsApp** | Orientación hormonal para mujeres, respaldada por una nutrióloga clínica |
