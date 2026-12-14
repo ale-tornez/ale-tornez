@@ -2,6 +2,8 @@
 
 <p align="center"><b>Acerco la tecnología y la seguridad digital a quienes creían que no era para ellos.</b></p>
 
+<p align="center"><i>I make technology and digital security feel like they're for everyone.</i></p>
+
 <p align="center">
   <a href="https://www.linkedin.com/in/alejandra-tornez"><img src="https://img.shields.io/badge/LinkedIn-Alejandra%20Tornez-E8006E?style=for-the-badge&logo=linkedin&logoColor=white&labelColor=080A10" alt="LinkedIn"></a>
   <a href="https://www.instagram.com/aletornezp"><img src="https://img.shields.io/badge/Instagram-@aletornezp-7B2FFF?style=for-the-badge&logo=instagram&logoColor=white&labelColor=080A10" alt="Instagram"></a>
@@ -43,6 +45,12 @@ Aquí vas a encontrar guías, laboratorios y herramientas para proteger tus cuen
 📜 Certificada por Anthropic en Agents, Claude API, Claude Code y Claude Cowork
 
 🏆 Mujer Emprendedora del Año, Premios Guayacán 2018
+
+---
+
+### 🌎 In English
+
+Ever felt like technology speaks a language nobody taught you? I build digital products and agents. I lead STEAM HER, a community that opens the door to tech for more women. I also explain digital security in simple words, so protecting yourself online feels easy. Everything you see here, I built from the idea to the launch. If something here moves you, let's talk 💬
 
 ---
 
