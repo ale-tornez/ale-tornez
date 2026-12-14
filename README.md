@@ -3,8 +3,8 @@
 <p align="center"><b>Acerco la tecnología y la seguridad digital a quienes creían que no era para ellos.</b></p>
 
 <p align="center">
-  <a href="https://www.linkedin.com/in/alejandra-tornez"><img src="https://img.shields.io/badge/LinkedIn-Alejandra%20Tornez-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
-  <a href="https://www.instagram.com/aletornezp"><img src="https://img.shields.io/badge/Instagram-@aletornezp-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram"></a>
+  <a href="https://www.linkedin.com/in/alejandra-tornez"><img src="https://img.shields.io/badge/LinkedIn-Alejandra%20Tornez-E8006E?style=for-the-badge&logo=linkedin&logoColor=white&labelColor=080A10" alt="LinkedIn"></a>
+  <a href="https://www.instagram.com/aletornezp"><img src="https://img.shields.io/badge/Instagram-@aletornezp-7B2FFF?style=for-the-badge&logo=instagram&logoColor=white&labelColor=080A10" alt="Instagram"></a>
 </p>
 
 ---
