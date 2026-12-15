@@ -7,6 +7,7 @@
 <p align="center">
   <a href="https://www.linkedin.com/in/alejandra-tornez"><img src="https://img.shields.io/badge/LinkedIn-Alejandra%20Tornez-E8006E?style=for-the-badge&logo=linkedin&logoColor=white&labelColor=080A10" alt="LinkedIn"></a>
   <a href="https://www.instagram.com/aletornezp"><img src="https://img.shields.io/badge/Instagram-@aletornezp-7B2FFF?style=for-the-badge&logo=instagram&logoColor=white&labelColor=080A10" alt="Instagram"></a>
+<a href="mailto:contacto@alejandratornez.com"><img src="https://img.shields.io/badge/Correo-contacto@alejandratornez.com-FF2D8A?style=for-the-badge&logoColor=white&labelColor=080A10" alt="Correo"></a>
 </p>
 
 ---
