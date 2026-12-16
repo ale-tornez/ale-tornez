@@ -43,9 +43,9 @@ Aquí vas a encontrar guías, laboratorios y herramientas para proteger tus cuen
 
 `🤖 Claude Code` &nbsp; `🐍 Python` &nbsp; `🗄️ Supabase` &nbsp; `▲ Vercel` &nbsp; `☁️ Cloudflare` &nbsp; `✈️ Bots de Telegram`
 
-📜 Certificada por Anthropic en Agents, Claude API, Claude Code y Claude Cowork
+📜 Cursos de Claude API, Claude Cowork, Agent skills y Model Context Protocol completados en Anthropic Academy
 
-🏆 Mujer Emprendedora del Año, Premios Guayacán 2018
+🏆 Mujer Emprendedora del Año, Premios Guayacán 2021
 
 ---
 
